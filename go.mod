@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/99designs/keyring v1.2.2
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/gen2brain/beeep v0.12.0
 	github.com/google/subcommands v1.2.0
 	golang.org/x/net v0.63.0
